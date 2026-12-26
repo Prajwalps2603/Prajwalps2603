@@ -14,12 +14,15 @@ I'm a software developer in Bengaluru, and I like owning the whole path: the int
 
 ## From idea to shipped
 
-| The idea | What I shipped | Built with |
-| :-- | :-- | :-- |
-| What if you could just ask India's drone rules a question? | **[Drone Intelligence System](https://github.com/Prajwalps2603/Drone-Intelligence-System)** answers in plain language and shows its sources. | React, FastAPI, ChromaDB, Gemini, MCP |
-| Could software learn to read a brain MRI? | **[Human Brain Tumor Detection](https://github.com/Prajwalps2603/Human_Brain_Tumor_Detection)** sorts scans into three tumor types or healthy. It won 1st place among my college's final-year projects. | Python, TensorFlow, Keras, Flask |
-| You can't search a phone call. | **[Audify AI](https://github.com/Prajwalps2603/Audify-AI)** turns call recordings into searchable transcripts that show who said what. | React Native, Kotlin, Node.js, Supabase |
-| Two families want the same hall on the same day. | **[BookMyVenue](https://github.com/Prajwalps2603/BookMyVenue)** makes sure only one of them gets it. [Try the live demo](https://prajwalps2603.github.io/BookMyVenue/). | React, Express, JWT, GitHub Actions |
+<a href="https://github.com/Prajwalps2603/Drone-Intelligence-System"><img src="https://raw.githubusercontent.com/Prajwalps2603/Prajwalps2603/main/assets/drone.svg" width="100%" alt="Drone Intelligence System: ask India's drone rules a question and get the answer with its source. Built with React, FastAPI, ChromaDB, Gemini and MCP."></a>
+
+<a href="https://github.com/Prajwalps2603/Human_Brain_Tumor_Detection"><img src="https://raw.githubusercontent.com/Prajwalps2603/Prajwalps2603/main/assets/brain.svg" width="100%" alt="Human Brain Tumor Detection: sorts brain scans into three tumor types or healthy. First place among final-year projects. Built with Python, TensorFlow, Keras and Flask."></a>
+
+<a href="https://github.com/Prajwalps2603/BookMyVenue"><img src="https://raw.githubusercontent.com/Prajwalps2603/Prajwalps2603/main/assets/venue.svg" width="100%" alt="BookMyVenue: venue booking that never books the same date twice. Built with React, Express, JWT and GitHub Actions."></a>
+
+<a href="https://github.com/Prajwalps2603/Audify-AI"><img src="https://raw.githubusercontent.com/Prajwalps2603/Prajwalps2603/main/assets/audify.svg" width="100%" alt="Audify AI: turns call recordings into text you can search, showing who said what. Built with React Native, Kotlin, Node.js and Supabase."></a>
+
+Click a scene to open its code. BookMyVenue also has a [live demo](https://prajwalps2603.github.io/BookMyVenue/).
 
 ## Tech stack
 
