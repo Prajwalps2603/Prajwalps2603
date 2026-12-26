@@ -1,7 +1,7 @@
 <a href="https://prajwalps2603.github.io/Portfolio/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prajwalps2603/Prajwalps2603/main/assets/hero-dark.svg">
-    <img src="https://raw.githubusercontent.com/Prajwalps2603/Prajwalps2603/main/assets/hero-light.svg" width="100%" alt="Prajwal M P, Software Developer. I turn ideas into complete, working software.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prajwalps2603/Prajwalps2603/main/assets/apps-dark.svg">
+    <img src="https://raw.githubusercontent.com/Prajwalps2603/Prajwalps2603/main/assets/apps-light.svg" width="100%" alt="Prajwal M P, Software Developer. Pencil sketches of six different apps roll through a line of code and come out finished: an online store, a digital invitation, a business dashboard, an AI agent, a 3D product viewer and a ride booking app.">
   </picture>
 </a>
 
